@@ -1,2 +1,2 @@
 # a-snake-game
-It's my first game which creatwith ai：）
+It's my first game which creat with ai：）
